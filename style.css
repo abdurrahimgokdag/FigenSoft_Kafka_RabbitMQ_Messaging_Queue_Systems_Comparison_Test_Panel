@@ -1,0 +1,206 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f6f8fc; /* Daha yumuşak arka plan */
+  color: #333;
+  margin: 0; padding: 0;
+}
+
+header {
+  background-color: #7da6f8; /* Soft mavi */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(125,166,248,0.2);
+}
+
+main {
+  margin-top: 40px; /* Header ile araya boşluk */
+}
+
+.form-container {
+  display: flex;
+  align-items: center; /* Ortada hizalama */
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.panel {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(125,166,248,0.15); /* Daha soft gölge */
+  padding: 25px;
+  width: 350px;
+  min-height: 420px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #7da6f8;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #7da6f8;
+}
+
+input[type="text"], input[type="number"], select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.8px solid #cfd8ff;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, select:focus {
+  outline: none;
+  border-color: #5d87f5;
+  box-shadow: 0 0 5px rgba(125,166,248,0.4);
+}
+
+button {
+  background-color: #7da6f8;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #5d87f5;
+}
+
+.submit-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%; /* Dikey ortalama */
+}
+
+.output-box {
+  display: flex;
+  flex-wrap: wrap;       /* Taşarsa alt satıra geç */
+  gap: 20px;             /* İki kutu arası boşluk */
+  justify-content: center;
+  background-color: #f0f4ff;
+  border: 1.5px solid #cfd8ff;
+  border-radius: 8px;
+  padding: 15px;
+  font-size: 1rem;
+  color: #3f3f3f;
+  margin-top: 30px;
+  width: calc(100% - 40px);
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.output-section {
+  flex: 0 1 48%;        /* Her biri %48 genişlikte */
+  box-sizing: border-box;
+  padding: 15px;
+  border-radius: 6px;
+  min-width: 280px;     /* Küçük ekranlarda küçülme sınırı */
+}
+
+@media (max-width: 850px) {
+  .output-box {
+    flex-direction: column;
+  }
+  .output-section {
+    flex: 1 1 100%;      /* Mobilde tam genişlik */
+  }
+}
+
+ 
+.kafka-output {
+  background: #eaf2ff;
+  border-left: 4px solid #7da6f8;
+}
+
+.rabbitmq-output {
+  background: #fff4e6;
+  border-left: 4px solid #f5a142;
+}
+
+@media (max-width: 850px) {
+  .form-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .panel {
+    width: 90%;
+    min-height: auto;
+  }
+  .submit-wrapper {
+    margin: 15px 0;
+    height: auto;
+  }
+}
+
+.output-section {
+    font-family: Arial, sans-serif;
+    margin: 10px 0;
+}
+.kafka-summary, .kafka-details {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.kafka-summary th, .kafka-details th {
+    background: #f4f4f4;
+    font-weight: bold;
+    padding: 6px;
+    text-align: left;
+}
+.kafka-summary td, .kafka-details td {
+    padding: 6px;
+    border-bottom: 1px solid #ddd;
+}
+.kafka-details tr:nth-child(even) {
+    background: #fafafa;
+}
+h4 {
+    margin: 8px 0;
+}
+
+ RabbitMQ Output
+.rabbitmq-summary, .rabbitmq-details {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.rabbitmq-summary th, .rabbitmq-details th {
+    background: #fff0e0; 
+    font-weight: bold;
+    padding: 6px;
+    text-align: left;
+}
+
+.rabbitmq-summary td, .rabbitmq-details td {
+    padding: 6px;
+    border-bottom: 1px solid #f5d6b2;
+}
+
+.rabbitmq-details tr:nth-child(even) {
+    background: #fff8f1;
+}
+
+.rabbitmq-output h4 {
+    margin: 8px 0;
+}  
